@@ -39,3 +39,13 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# SecureVote local/generated files
+.venv/
+.env
+.env.*
+!.env.example
+dist-*/
+candidate-feature-backup-*/
+*_patch.js
+*-before-*.js
